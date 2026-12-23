@@ -128,7 +128,7 @@
 
   /* ===== WORKS ===== */
   .works{background:#0a0a0a}
-  .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
   .work{background:#141414;border:1px solid var(--line);border-radius:14px;padding:0;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,border-color .35s}
   .work:hover{transform:translateY(-6px);border-color:rgba(216,255,62,.5)}
   .work-visual{height:132px;position:relative;overflow:hidden;border-bottom:1px solid var(--line);display:grid;place-items:center}
@@ -270,8 +270,8 @@
       </div>
       <div class="asidecard">
         <div class="k">AI 落地</div>
-        <div class="v">3 个作品 <small>· 均可运行</small></div>
-        <p>知识助手 · 报告 Agent · 生图工具，附 GitHub 开源链接</p>
+        <div class="v">4 个作品 <small>· 均可运行</small></div>
+        <p>知识助手 · 报告 Agent · 生图工具 · 一稿四方，附 GitHub 开源链接</p>
       </div>
     </aside>
   </div>
@@ -355,7 +355,7 @@
   <div class="section-inner">
     <div class="sec-head">
       <h2 id="works-title" class="reveal">开源作品<span> / AI × 工程</span></h2>
-      <p class="reveal">不止是截图——前两个可在浏览器直接上手，桌面应用附在线介绍页；全部开源、可追溯。</p>
+      <p class="reveal">不止是截图——知识助手、报告 Agent 可在浏览器直接上手，桌面应用附在线介绍页与安装包；全部开源、可追溯。</p>
     </div>
     <div class="work-grid">
 
@@ -440,8 +440,42 @@
         </div>
       </article>
 
+      <article class="work reveal">
+        <div class="work-visual">
+          <span class="work-num">04 / DESKTOP</span>
+          <svg viewBox="0 0 400 132" preserveAspectRatio="none" aria-hidden="true">
+            <rect width="400" height="132" fill="#0e1008"/>
+            <g stroke="#d8ff3e" stroke-width="1" opacity=".55" fill="none">
+              <rect x="28" y="42" width="88" height="48" rx="6"/>
+              <rect x="284" y="14" width="88" height="22" rx="4"/>
+              <rect x="284" y="43" width="88" height="22" rx="4"/>
+              <rect x="284" y="72" width="88" height="22" rx="4"/>
+              <rect x="284" y="101" width="88" height="22" rx="4"/>
+              <path d="M116 66h60M176 25v87M176 25h108M176 54h108M176 83h108M176 112h108"/>
+            </g>
+            <g fill="#d8ff3e" font-family="monospace" font-size="9" opacity=".9" text-anchor="middle">
+              <text x="72" y="70">母版</text>
+              <text x="328" y="29">小红书</text>
+              <text x="328" y="58">抖音</text>
+              <text x="328" y="87">B站</text>
+              <text x="328" y="116">视频号</text>
+            </g>
+          </svg>
+        </div>
+        <div class="work-body">
+          <h3>一稿四方</h3>
+          <div class="en">Multi-Post Studio · 跨平台桌面软件</div>
+          <p>一次编辑母版，按小红书 / 抖音 / B站 / 视频号各自规则自动适配字段与上限，再映射到各平台发布表单，避免重复填表。Mac / Windows 双端，登录态本机加密、不上传服务器。</p>
+          <div class="work-tags"><span>Tauri 2.0</span><span>React 19</span><span>Playwright</span><span>AES-256-GCM</span><span>字段映射</span></div>
+          <div class="work-links">
+            <a class="primary" href="https://github.com/Booth-Yc/multi-post-studio" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg>GitHub 仓库</a>
+            <a class="secondary" href="https://github.com/Booth-Yc/multi-post-studio/releases/tag/v0.2.0" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 2v9M4 7l4 4 4-4M3 13h10"/></svg>下载安装包</a>
+          </div>
+        </div>
+      </article>
+
     </div>
-    <div class="works-note reveal">这三个作品共同回答一个问题：<b>我不仅能提想法，还能把它做出来、讲清楚、开放给别人检验。</b> 对 FDE / 解决方案岗位而言，这比任何自述都有说服力。</div>
+    <div class="works-note reveal">这四个作品共同回答一个问题：<b>我不仅能提想法，还能把它做出来、讲清楚、开放给别人检验。</b> 对 FDE / 解决方案岗位而言，这比任何自述都有说服力。</div>
   </div>
 </section>
 
