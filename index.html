@@ -213,6 +213,26 @@
       max-width: 576px;
     }
 
+    /* Mobile-only static portrait (feathered from the hero video frame) */
+    .hero-portrait { display: none; }
+    @media (max-width: 767px) {
+      /* On narrow screens the full-bleed video crops the figure huge behind the text;
+         use a clean static portrait instead, keeping the light-gray canvas. */
+      .bg-video { display: none; }
+      .hero-portrait {
+        display: block;
+        position: absolute;
+        top: 128px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: min(82vw, 340px);
+        height: auto;
+        z-index: 1;
+        pointer-events: none;
+        user-select: none;
+      }
+    }
+
     /* Intro label (no blur, crisp) */
     .blurred-label {
       pointer-events: none;
@@ -610,6 +630,7 @@
 
   <!-- Hero -->
   <section class="hero" id="top">
+    <img class="hero-portrait" src="hero-portrait.png" alt="" aria-hidden="true">
     <div class="hero-content">
       <div class="blurred-label">
         <span>你好，我是杨晨，</span><br>
